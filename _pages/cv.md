@@ -9,22 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-
-| Degree | Institution |
-| --- | --- |
-| M.S. | Huazhong University of Science and Technology |
-| B.S. | Wuhan University of Technology |
-
-Work Experience
-======
-
-| Period | Organization |
-| --- | --- |
-| Apr 2026 – Present | Xense Robotics Technology (Shanghai) |
-| Jun 2024 – Mar 2026 | Huawei Technologies |
-
 Research Interests
 ======
 * Robotic Manipulation

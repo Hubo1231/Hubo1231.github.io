@@ -18,7 +18,17 @@ Research Interests
 * **Reinforcement Learning for VLA** — integrating RL with VLA models to improve robot policies
 * **Data Collection Pipelines** — building pipelines for collecting and curating robot manipulation data
 
+Education
+======
+* M.S., Huazhong University of Science and Technology
+* B.S., Wuhan University of Technology
+
+Work Experience
+======
+* Apr 2026 – Present, Xense Robotics Technology (Shanghai)
+* Jun 2024 – Mar 2026, Huawei Technologies
+
 Contact
 ======
-* Email: [1195132365@qq.com](mailto:1195132365@qq.com)
+* Email: [hubo1037@gmail.com](mailto:hubo1037@gmail.com)
 * GitHub: [Hubo1231](https://github.com/Hubo1231)
