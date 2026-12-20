@@ -11,13 +11,19 @@ redirect_from:
 
 Education
 ======
-* **M.S.**, Huazhong University of Science and Technology
-* **B.S.**, Wuhan University of Technology
+
+| Degree | Institution |
+| --- | --- |
+| M.S. | Huazhong University of Science and Technology |
+| B.S. | Wuhan University of Technology |
 
 Work Experience
 ======
-* **Apr 2026 – Present**: Xense Robotics Technology (Shanghai)
-* **Jun 2024 – Mar 2026**: Huawei Technologies
+
+| Period | Organization |
+| --- | --- |
+| Apr 2026 – Present | Xense Robotics Technology (Shanghai) |
+| Jun 2024 – Mar 2026 | Huawei Technologies |
 
 Research Interests
 ======
@@ -35,8 +41,6 @@ Skills
 
 Projects
 ======
-* **xense-openpi** — π₀ / π₀-FAST / π₀.₅ vision-language-action models adapted to Xense platforms; fine-tuning and real-world deployment on BiARX5, BiFlexiv and XTac-UMI dual-arm rigs. [GitHub](https://github.com/Hubo1231/xense-openpi)
-* **xense-tac-encoder** — Tactile encoder for robot manipulation. [GitHub](https://github.com/Hubo1231/xense-tac-encoder)
 
 Publications
 ======

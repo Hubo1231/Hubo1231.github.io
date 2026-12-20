@@ -26,9 +26,9 @@ author:
   avatar           : "profile.png"
   name             : "Bo Hu"
   pronouns         : # example: "she/her"  
-  bio              : "Robotics engineer at Xense Robotics Technology (Shanghai). Working on robotic manipulation, vision-language-action models, and reinforcement learning."
+  bio              : "Working on robotic manipulation, vision-language-action models, and reinforcement learning."
   location         : "Shanghai, China"
-  employer         : "Xense Robotics Technology (Shanghai)"
+  employer         : 
   uri              : "https://github.com/Hubo1231"
   email            : "1195132365@qq.com" 
 
